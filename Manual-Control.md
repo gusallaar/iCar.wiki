@@ -1,5 +1,3 @@
-This is the description for the manual control.
-
 # Description
 
 # Functional Requirements
