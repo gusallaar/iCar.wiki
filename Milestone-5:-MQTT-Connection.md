@@ -19,6 +19,7 @@ MQTT connection is required to send the user commands from the app to car like t
 * The car stops moving when the MQTT connection disconnects
 * The UI input will be sent to the car through the broker to get a more accurate transport message.
 
-# User Stories
-
 # Scenario
+
+* The connection is lost while driving
+* The app connects to the car through MQTT broker
