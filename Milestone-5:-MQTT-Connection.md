@@ -10,7 +10,6 @@ MQTT connection is required to send the user commands from the app to car like t
 * Upon the app connection establishment with the broker, a popup messgae should appear
 * Upon the app disconnection to the broker, a popup messgae should appear
 * The smart car shall respond to the commands/data it receives via the MQTT connection.
-* The app shall display the feed captured by the car camera sensor
 
 # Non-Functional Requirements
 
