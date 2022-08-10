@@ -11,7 +11,7 @@ On this section, I want to check the basic performances of the _iCar_.
 
 
 # Non-Functional Requirements
-
+* The car should respond in less than 2 seconds
 
 
 # User Stories
@@ -20,3 +20,4 @@ On this section, I want to check the basic performances of the _iCar_.
 * As a user I want a user-friendly log in system, so that process of using the app would be smoother.
 
 # Scenario
+* The car changes its path based on the commands from user
