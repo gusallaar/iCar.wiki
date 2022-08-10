@@ -16,4 +16,7 @@ On this section, I want to check the basic performances of the _iCar_.
 
 # User Stories
 
+* As a user I want a smooth working UI, so that I can use the functions of the app properly.
+* As a user I want a user-friendly log in system, so that process of using the app would be smoother.
+
 # Scenario
